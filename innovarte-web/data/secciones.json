@@ -1,0 +1,50 @@
+{
+  "whatsapp": "523222725892",
+  "secciones": [
+    {
+      "id": "stickers",
+      "nombre": "Stickers",
+      "color": "#F76B5C",
+      "textoBlanco": false,
+      "banner": "",
+      "descripcion": "",
+      "etiquetas": []
+    },
+    {
+      "id": "invitaciones",
+      "nombre": "Invitaciones",
+      "color": "#8DBF8B",
+      "textoBlanco": false,
+      "banner": "",
+      "descripcion": "",
+      "etiquetas": []
+    },
+    {
+      "id": "etiquetas",
+      "nombre": "Etiquetas",
+      "color": "#F5B041",
+      "textoBlanco": false,
+      "banner": "",
+      "descripcion": "",
+      "etiquetas": []
+    },
+    {
+      "id": "diseno",
+      "nombre": "Diseño e impresión",
+      "color": "#2F6FC0",
+      "textoBlanco": true,
+      "banner": "",
+      "descripcion": "",
+      "etiquetas": []
+    },
+    {
+      "id": "tramites",
+      "nombre": "Trámites y papelería",
+      "color": "#B0136B",
+      "textoBlanco": true,
+      "banner": "",
+      "descripcion": "",
+      "etiquetas": []
+    }
+  ]
+}

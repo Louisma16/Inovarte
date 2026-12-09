@@ -1,0 +1,34 @@
+
+:root{--bg:#fff;--tx:#16294F;--ink:#16294F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:600 17px Nunito,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:20px 20px 40px}
+h1,h2,.card,.btn{font-family:'Lilita One',system-ui,sans-serif;font-weight:400}
+h1{font-size:48px;margin:8px 0;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:22px}
+.card,.btn{border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);color:var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.card{min-height:140px;border-radius:26px;font-size:32px;text-align:left;padding:20px;display:flex;align-items:flex-end}
+.card:active,.card.hit,.btn:active{transform:translate(4px,4px) scale(.97);box-shadow:2px 2px 0 var(--ink)}
+.btn{border-radius:40px;padding:12px 22px;font-size:20px;background:#fff;text-decoration:none;display:inline-block}
+button:focus-visible,a:focus-visible{outline:4px dashed #2F6FC0;outline-offset:4px}
+.speed{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.speed button{font:800 15px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:30px;border:3px solid var(--ink);background:#fff;color:var(--ink)}
+.speed button[aria-pressed="true"]{background:#F5B041}
+.banner{border-radius:26px;border:4px solid var(--ink);color:var(--ink);padding:24px;margin:18px 0}
+.banner.light,.card.light{color:#fff}
+.banner h2{font-size:42px;margin:0}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 24px}
+.photos div{aspect-ratio:1;border:3px dashed var(--tx);border-radius:18px;display:grid;place-items:center}
+[hidden]{display:none!important}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:9;display:none}
+.logo{display:block;width:240px;max-width:70%;margin:auto}
+.centro{text-align:center}
+.card{flex-direction:column;justify-content:flex-end;align-items:stretch;gap:12px}
+.card .foto,.photos .foto{display:grid;place-items:center;width:100%;object-fit:cover;background:#fff;color:#16294F;border:3px solid #16294F;border-radius:16px}
+.card .foto{height:150px;font:800 16px Nunito,sans-serif}
+.photos .foto{aspect-ratio:1}
+.photos button{background:none;border:0;padding:0;color:inherit;font:800 16px Nunito,sans-serif;cursor:pointer}
+#chips span{display:inline-block;border:3px solid var(--tx);border-radius:30px;padding:6px 14px;margin:0 8px 8px 0}
+dialog{width:min(92vw,640px);border:4px solid #16294F;border-radius:24px}
+#carrusel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-top:16px}
+#carrusel img{width:100%;flex:none;max-height:60vh;object-fit:contain;scroll-snap-align:center}
